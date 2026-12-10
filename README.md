@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hey, I'm Nikola
 
-<!--
-**NikolaKit/NikolaKit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Python developer focused on web automation, scraping, and custom bots. I mostly build scripts that handle repetitive browser workflows, extract data, and stay reliable under rate limits and session timeouts.
 
-Here are some ideas to get you started:
+#### Stack
+- Python (Playwright, Requests, BeautifulSoup, discord.py, Streamlit...)
+- REST APIs, JSON storage, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Pinned work
+- [resilient-api-automation-poc](https://github.com/NikolaKit/resilient-api-automation-poc) - Automation worker with persistent cookie sessions, deque task queueing, and automatic HTTP 429 recovery against a local mock API.
+- [simple-book-price-tracker](https://github.com/NikolaKit/simple-book-price-tracker) - Lightweight scraper for tracking book prices and parsing structured page data.
+
+#### Contact
+Open to freelance automation, scraping, and bot projects. Best way to reach me is on Discord: `dzonibro`
